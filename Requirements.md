@@ -6,6 +6,8 @@ It is a requirement that the Open Maine website:
   * Shows what skillsets each project is looking for.
   * Lets people know when the next meeting and where it is.
   * Lets people know how to connect outside of the meetings.
+  * Makes it clear that we're a Code for America brigade and explains what that is.
+  * Uses engaging content like images and videos.
 
 * Is easy to implement and maintain given the skillsets of our team.
   * Doesn't require posting events in more than one place.
