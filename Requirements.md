@@ -9,6 +9,7 @@ It is a requirement that the Open Maine website:
   * Makes it clear that we're a Code for America brigade and explains what that is.
   * Uses engaging content like images and videos.
   * Explains what Slack is and why someone might want to join us there.
+  * Explains our ground rules such as the code of conduct.
 
 * Is easy to implement and maintain given the skillsets of our team.
   * Doesn't require posting events in more than one place.
